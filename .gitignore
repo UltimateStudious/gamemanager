@@ -40,5 +40,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-/dowloads/tictactoe.apk
-/dowloads/tictactoe.zip
+/downloads/tictactoe.apk
+/downloads/tictactoe.zip
+    
